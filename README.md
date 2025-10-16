@@ -58,8 +58,7 @@ LSTM(50 units, return_sequences=True)
 → Dense(1)
 ```
 
-## 🎯 Use Cases for Deriv
-
+## 🎯 Use Cases
 - **Trading Strategy Development**: Predictive analytics for automated trading
 - **Risk Management**: Confidence scoring for position sizing
 - **Market Analysis**: Understanding price patterns and trends
